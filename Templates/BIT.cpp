@@ -1,3 +1,4 @@
+#define ll long long
 class BIT{
 
     int n;
